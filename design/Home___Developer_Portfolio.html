@@ -1,0 +1,1321 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubham Pawar — Product Designer | AI Engineer | IIT Madras</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="663ab5e20d2e2570===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#10B981',
+        'success': '#10B981',
+        'error': '#EF4444',
+        'light-primary': '#111111',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#777777',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#111111',
+        'light-surface-container': '#F7F7F7',
+        'light-outline': '#E5E5E5',
+        'dark-primary': '#EEEEEE',
+        'dark-on-primary': '#0A0A0A',
+        'dark-secondary': '#888888',
+        'dark-surface': '#0A0A0A',
+        'dark-on-surface': '#EDEDED',
+        'dark-surface-container': '#141414',
+        'dark-outline': '#222222',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'section': '24px',
+        'container-max': '570px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg-mobile': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md-mobile': ['14px', { lineHeight: '18px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '19px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md-mobile': ['13px', { lineHeight: '19px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm-mobile': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md-mobile': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm-mobile': ['10px', { lineHeight: '13px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'theme-transition': '150ms',
+        'button-hover': '100ms',
+        'card-hover': '150ms',
+      },
+      transitionDelay: {
+        'theme-transition': '0ms',
+        'button-hover': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'theme-transition': 'ease-in-out',
+        'button-hover': 'ease-out',
+        'card-hover': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    /* Subtle dot grid pattern for banner */
+    .bg-dotted-banner {
+      background-image: radial-gradient(#E5E5E5 1.25px, transparent 1.25px);
+      background-size: 14px 14px;
+    }
+    .dark .bg-dotted-banner {
+      background-image: radial-gradient(#292929 1.25px, transparent 1.25px);
+      background-size: 14px 14px;
+    }
+    /* Heatmap cell transitions */
+    .heatmap-cell {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased flex flex-col items-center py-0 sm:py-8 transition-colors duration-150">
+
+  <!-- Main 570px Container with hairline border -->
+  <div class="w-full max-w-[570px] bg-light-surface dark:bg-dark-surface border-x sm:border-y border-light-outline dark:border-dark-outline sm:rounded-lg overflow-hidden flex flex-col shadow-none transition-colors duration-150">
+
+    <!-- GLOBAL NAVIGATION HEADER -->
+    <header class="w-full px-5 py-3 border-b border-light-outline dark:border-dark-outline flex items-center justify-between sticky top-0 bg-light-surface/95 dark:bg-dark-surface/95 z-30 transition-colors">
+      <!-- Left: Wordmark / Logo -->
+      <a href="Home.html" class="font-mono text-body-sm font-semibold tracking-tight text-light-on-surface dark:text-dark-on-surface hover:opacity-80 transition-opacity">Shubham Pawar</a>
+
+      <!-- Right Navigation Items -->
+      <div class="flex items-center gap-3 sm:gap-4">
+        <nav class="flex items-center gap-3 text-body-sm">
+          <a href="../projects/Projects.html" class="text-light-secondary dark:text-dark-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">
+            Projects
+          </a>
+          <a href="../contact/Contact.html" class="text-light-secondary dark:text-dark-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">
+            Contact
+          </a>
+        </nav>
+
+        <div class="h-3.5 w-px bg-light-outline dark:bg-dark-outline"></div>
+
+        <!-- Search button (⌘K) -->
+        <button id="search-btn" type="button" class="flex items-center gap-1.5 px-2 py-1 rounded border border-light-outline dark:border-dark-outline text-[11px] text-light-secondary dark:text-dark-secondary hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors" title="Search (⌘K)">
+          <span class="material-symbols-outlined text-xs">search</span>
+          <kbd class="font-mono text-[10px] hidden sm:inline">⌘K</kbd>
+        </button>
+
+        <!-- Sound Toggle -->
+        <button id="sound-toggle" type="button" class="text-light-secondary dark:text-dark-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface p-1 rounded transition-colors" title="Toggle audio feedback" aria-label="Sound Toggle">
+          <span id="sound-icon" class="material-symbols-outlined text-sm">volume_up</span>
+        </button>
+
+        <!-- Light / Dark Theme Toggle -->
+        <button id="theme-toggle" type="button" class="text-light-secondary dark:text-dark-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface p-1 rounded transition-colors" title="Toggle light/dark theme" aria-label="Theme Toggle">
+          <span id="theme-icon" class="material-symbols-outlined text-sm">dark_mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- INTERACTIVE 3D DOTTED BANNER STRIP -->
+    <div id="dotted-banner-3d" class="relative w-full h-[100px] border-b border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface overflow-hidden select-none touch-pan-y" aria-hidden="true">
+      <canvas id="dotted-banner-canvas" class="block w-full h-full pointer-events-none"></canvas>
+    </div>
+
+    <!-- SECTION A: HERO / PROFILE -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <!-- Square Profile Avatar -->
+          <div class="w-12 h-12 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex items-center justify-center font-mono font-medium text-sm text-light-primary dark:text-dark-primary shrink-0 select-none">
+            SP
+          </div>
+
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2">
+              <h1 class="font-headline text-headline-md font-semibold text-light-on-surface dark:text-dark-on-surface">
+                Shubham Pawar
+              </h1>
+              <!-- Availability Indicator -->
+              <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface text-[10px] text-light-secondary dark:text-dark-secondary">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent animate-pulse"></span>
+                Available
+              </span>
+            </div>
+            <p class="text-body-sm text-light-secondary dark:text-dark-secondary">
+              Product Engineer | AI Engineer | IIT Madras
+            </p>
+          </div>
+        </div>
+
+        <!-- Action buttons -->
+        <div class="flex items-center gap-2 w-full sm:w-auto">
+          <a href="../contact/Contact.html" class="flex-1 sm:flex-initial inline-flex items-center justify-center px-3 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-medium text-body-sm hover:opacity-90 active:scale-[0.98] transition-all cursor-pointer">
+            <span data-design-text-token="label-md">Book a call</span>
+          </a>
+          <a href="mailto:shubhampawariitm00@gmail.com" class="flex-1 sm:flex-initial inline-flex items-center justify-center px-3 py-1.5 rounded-DEFAULT border border-light-outline dark:border-dark-outline bg-transparent text-light-on-surface dark:text-dark-on-surface font-medium text-body-sm hover:bg-light-surface-container dark:hover:bg-dark-surface-container active:scale-[0.98] transition-all cursor-pointer">
+            <span data-design-text-token="label-md">Send an email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION B: ABOUT -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary mb-3">
+        About
+      </h2>
+      <ul class="space-y-2 text-body-md text-light-on-surface dark:text-dark-on-surface">
+        <li class="flex items-start gap-2">
+          <span class="text-light-secondary dark:text-dark-secondary mt-1 text-xs">•</span>
+          <span>
+            I started with product design, where I learned to understand users, solve problems, and create intuitive digital experiences. Over time, I moved closer to engineering, turning ideas and designs into functional products.
+          </span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-light-secondary dark:text-dark-secondary mt-1 text-xs">•</span>
+          <span>
+            Today, I work at the intersection of <strong class="font-medium underline decoration-light-outline dark:decoration-dark-outline decoration-1 underline-offset-2">product design</strong>, <strong class="font-medium underline decoration-light-outline dark:decoration-dark-outline decoration-1 underline-offset-2">software engineering</strong>, and <strong class="font-medium underline decoration-light-outline dark:decoration-dark-outline decoration-1 underline-offset-2">artificial intelligence</strong>. I enjoy building end-to-end products, experimenting with emerging technologies, and turning complex ideas into simple, usable solutions.
+          </span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-light-secondary dark:text-dark-secondary mt-1 text-xs">•</span>
+          <span>
+            Currently working on product development at RBG Labs, IIT Madras, exploring AI engineering, LLMs, RAG systems, and agentic workflows. I&#39;m also building Eclipse Studio, my AI automation venture.
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION C: CONNECT -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary mb-3">
+        Connect
+      </h2>
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="https://www.linkedin.com/in/shubhampawar27/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface text-body-sm font-medium hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">
+          <span class="material-symbols-outlined text-[13px]" aria-hidden="true">badge</span>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://www.behance.net/samuiuxdesign" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface text-body-sm font-medium hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">
+          <span class="font-mono text-[11px] font-bold">Bē</span>
+          <span>Behance</span>
+        </a>
+        <a href="../contact/Contact.html" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface text-body-sm font-medium hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">
+          <span class="material-symbols-outlined text-[13px]" aria-hidden="true">mail</span>
+          <span>Contact</span>
+        </a>
+        <a href="mailto:shubhampawariitm00@gmail.com" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface text-body-sm font-medium hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">
+          <span class="material-symbols-outlined text-[13px]" aria-hidden="true">alternate_email</span>
+          <span>Email</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION D: EXPERIENCE -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary mb-3">
+        Experience
+      </h2>
+      <div class="divide-y divide-light-outline dark:divide-dark-outline">
+        <!-- Entry 1 -->
+        <div class="py-3 first:pt-0 flex items-start justify-between gap-3">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container flex items-center justify-center font-mono text-xs font-bold shrink-0">
+              IIT
+            </div>
+            <div>
+              <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+                Indian Institute of Technology Madras
+              </div>
+              <div class="text-body-sm text-light-secondary dark:text-dark-secondary">
+                Product Development Intern · RBG Labs
+              </div>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="font-mono text-[11px] text-light-secondary dark:text-dark-secondary">
+              Oct 2026 — Present
+            </span>
+          </div>
+        </div>
+
+        <!-- Entry 2 -->
+        
+
+        <!-- Entry 3 -->
+        
+
+        <!-- Entry 4 -->
+        
+
+        <!-- Entry 5 -->
+        <div class="py-3 flex items-start justify-between gap-3">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container flex items-center justify-center font-mono text-xs font-bold shrink-0">
+              L
+            </div>
+            <div>
+              <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+                Lollypop Design Studio
+              </div>
+              <div class="text-body-sm text-light-secondary dark:text-dark-secondary">
+                UX Designer Intern · Chennai, India
+              </div>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="font-mono text-[11px] text-light-secondary dark:text-dark-secondary">
+              Jun 2026 — Oct 2026
+            </span>
+          </div>
+        </div>
+
+        <!-- Entry 6 -->
+        <div class="py-3 flex items-start justify-between gap-3">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container flex items-center justify-center font-mono text-xs font-bold shrink-0">
+              FL
+            </div>
+            <div>
+              <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+                Freelance
+              </div>
+              <div class="text-body-sm text-light-secondary dark:text-dark-secondary">
+                UI/UX &amp; Brand Designer · Early-stage Products
+              </div>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="font-mono text-[11px] text-light-secondary dark:text-dark-secondary">
+              Jun 2026 — Oct 2026
+            </span>
+          </div>
+        </div>
+
+        <!-- Entry 7 -->
+        <div class="py-3 last:pb-0 flex items-start justify-between gap-3">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container flex items-center justify-center font-mono text-xs font-bold shrink-0">
+              M
+            </div>
+            <div>
+              <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+                Ments
+              </div>
+              <div class="text-body-sm text-light-secondary dark:text-dark-secondary">
+                Business Development Intern · IIT Madras
+              </div>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="font-mono text-[11px] text-light-secondary dark:text-dark-secondary">
+              Feb 2026 — Mar 2026
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION E: ACTIVITY (GITHUB-STYLE HEATMAP) -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary">
+          Activity
+        </h2>
+        <span class="font-mono text-[11px] text-light-secondary dark:text-dark-secondary">
+          1,482 commits in 2026
+        </span>
+      </div>
+
+      <!-- Heatmap container -->
+      <div class="p-3 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container overflow-x-auto">
+        <div class="min-w-[480px]">
+          <!-- Month labels -->
+          <div class="flex text-[10px] font-mono text-light-secondary dark:text-dark-secondary mb-1.5 pl-6 gap-7">
+            <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span>
+          </div>
+
+          <!-- Heatmap Grid -->
+          <div class="flex gap-1.5">
+            <!-- Weekday indicators -->
+            <div class="flex flex-col justify-between text-[9px] font-mono text-light-secondary dark:text-dark-secondary pr-1">
+              <span>Mon</span>
+              <span>Wed</span>
+              <span>Fri</span>
+            </div>
+
+            <!-- 32 Weeks simulated columns -->
+            <div id="heatmap-grid" class="flex gap-1">
+              <!-- Dynamically generated or static dense grid -->
+            <div class="flex flex-col gap-1"><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div></div><div class="flex flex-col gap-1"><div class="heatmap-cell bg-emerald-700 dark:bg-emerald-500" title="Contributions: 12"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div><div class="heatmap-cell bg-emerald-200 dark:bg-emerald-950" title="Contributions: 3"></div><div class="heatmap-cell bg-light-outline dark:bg-dark-outline" title="Contributions: 0"></div><div class="heatmap-cell bg-emerald-600 dark:bg-emerald-600" title="Contributions: 9"></div><div class="heatmap-cell bg-emerald-400 dark:bg-emerald-800" title="Contributions: 6"></div></div></div>
+          </div>
+
+          <!-- Legend -->
+          <div class="mt-3 flex items-center justify-between text-[10px] font-mono text-light-secondary dark:text-dark-secondary">
+            <span>Learn how we count contributions</span>
+            <div class="flex items-center gap-1.5">
+              <span>Less</span>
+              <span class="heatmap-cell bg-light-outline dark:bg-dark-outline"></span>
+              <span class="heatmap-cell bg-emerald-200 dark:bg-emerald-950"></span>
+              <span class="heatmap-cell bg-emerald-400 dark:bg-emerald-800"></span>
+              <span class="heatmap-cell bg-emerald-600 dark:bg-emerald-600"></span>
+              <span class="heatmap-cell bg-emerald-700 dark:bg-emerald-500"></span>
+              <span>More</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION F: PROJECTS (FIRST TWO FEATURED IN 2-COLUMN GRID) -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary">
+          Projects
+        </h2>
+        <span class="text-body-sm text-light-secondary dark:text-dark-secondary">
+          Featured works
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <!-- Project 1: B2C Track -->
+        <article class="group rounded-md border border-light-outline dark:border-dark-outline overflow-hidden bg-light-surface dark:bg-dark-surface flex flex-col">
+          <div class="relative w-full aspect-[16/10] bg-light-surface-container dark:bg-dark-surface-container overflow-hidden border-b border-light-outline dark:border-dark-outline flex items-center justify-center p-3">
+            <div class="w-full h-full rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface p-2 flex flex-col justify-between group-hover:scale-[1.02] transition-transform duration-150">
+              <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-1">
+                <span class="font-mono text-[9px] text-light-secondary dark:text-dark-secondary">b2ctrack.app</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+              </div>
+              <div class="space-y-1">
+                <div class="h-2 w-3/4 rounded bg-light-surface-container dark:bg-dark-surface-container"></div>
+                <div class="h-2 w-1/2 rounded bg-light-surface-container dark:bg-dark-surface-container"></div>
+              </div>
+              <div class="flex gap-1">
+                <div class="h-4 flex-1 rounded bg-light-primary dark:bg-dark-primary opacity-80"></div>
+                <div class="h-4 w-10 rounded border border-light-outline dark:border-dark-outline"></div>
+              </div>
+            </div>
+          </div>
+          <div class="p-3 flex flex-col flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <h3 class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface truncate">
+                B2C Track
+              </h3>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <a href="#" class="px-1.5 py-0.5 rounded text-[10px] font-medium border border-light-outline dark:border-dark-outline hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">Live</a>
+                <a href="#" class="px-1.5 py-0.5 rounded text-[10px] font-medium border border-light-outline dark:border-dark-outline hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">Code</a>
+              </div>
+            </div>
+            <p class="text-light-secondary dark:text-dark-secondary text-[12px] line-clamp-2 mb-3">
+              Consumer tracking analytics platform with real-time conversion insights and telemetry.
+            </p>
+            <div class="mt-auto flex flex-wrap gap-1">
+              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-secondary dark:text-dark-secondary">Product Design</span>
+              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-secondary dark:text-dark-secondary">Analytics</span>
+              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-secondary dark:text-dark-secondary">UI/UX</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: AI Video Portfolio -->
+        <article class="group rounded-md border border-light-outline dark:border-dark-outline overflow-hidden bg-light-surface dark:bg-dark-surface flex flex-col">
+          <div class="relative w-full aspect-[16/10] bg-light-surface-container dark:bg-dark-surface-container overflow-hidden border-b border-light-outline dark:border-dark-outline flex items-center justify-center p-3">
+            <div class="w-full h-full rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface p-2 flex flex-col justify-between group-hover:scale-[1.02] transition-transform duration-150">
+              <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-1">
+                <span class="font-mono text-[9px] text-light-secondary dark:text-dark-secondary">aivideo.portfolio</span>
+                <span class="font-mono text-[9px] text-accent">v1.0</span>
+              </div>
+              <div class="space-y-1">
+                <div class="h-2 w-2/3 rounded bg-light-surface-container dark:bg-dark-surface-container"></div>
+                <div class="h-2 w-full rounded bg-light-surface-container dark:bg-dark-surface-container"></div>
+              </div>
+              <div class="flex justify-between items-center text-[8px] font-mono text-light-secondary dark:text-dark-secondary">
+                <span>RAG pipeline</span>
+                <span>video synth</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-3 flex flex-col flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <h3 class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface truncate">
+                AI Video Portfolio
+              </h3>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <a href="#" class="px-1.5 py-0.5 rounded text-[10px] font-medium border border-light-outline dark:border-dark-outline hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">Live</a>
+                <a href="#" class="px-1.5 py-0.5 rounded text-[10px] font-medium border border-light-outline dark:border-dark-outline hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">Code</a>
+              </div>
+            </div>
+            <p class="text-light-secondary dark:text-dark-secondary text-[12px] line-clamp-2 mb-3">
+              Interactive generative AI video showcase utilizing agentic workflows and automated synthesis.
+            </p>
+            <div class="mt-auto flex flex-wrap gap-1">
+              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-secondary dark:text-dark-secondary">Generative AI</span>
+              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-secondary dark:text-dark-secondary">Python</span>
+              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-secondary dark:text-dark-secondary">LLMs</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Centered See all projects button -->
+      <div class="mt-4 text-center">
+        <a href="../projects/Projects.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-DEFAULT border border-light-outline dark:border-dark-outline text-body-sm font-medium hover:border-light-on-surface dark:hover:border-dark-on-surface transition-colors">
+          <span>See all projects</span>
+          <span class="font-mono text-xs">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION G: SKILLS & AREAS OF INTEREST -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary mb-3">
+        Skills &amp; Areas of Interest
+      </h2>
+      <div class="space-y-3">
+        <!-- Product & Design -->
+        <div>
+          <span class="font-mono text-[10px] text-light-secondary dark:text-dark-secondary block mb-1.5">Product &amp; Design</span>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">UI/UX Design</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Product Design</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">User Research</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Wireframing</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Prototyping</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Brand Identity</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Design Systems</span>
+          </div>
+        </div>
+
+        <!-- AI & Machine Learning -->
+        <div>
+          <span class="font-mono text-[10px] text-light-secondary dark:text-dark-secondary block mb-1.5">AI &amp; Machine Learning</span>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Python</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Generative AI</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Large Language Models</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">RAG Systems</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">LangChain</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">AI Automation</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Agentic Workflows</span>
+          </div>
+        </div>
+
+        <!-- Engineering -->
+        <div>
+          <span class="font-mono text-[10px] text-light-secondary dark:text-dark-secondary block mb-1.5">Engineering</span>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">API Integration</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Product Engineering</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Python Development</span>
+            <span class="px-2 py-0.5 rounded border border-light-outline dark:border-dark-outline text-[11px] font-mono bg-light-surface dark:bg-dark-surface">Automation Workflows</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: EDUCATION -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary mb-3">
+        Education
+      </h2>
+      <div class="divide-y divide-light-outline dark:divide-dark-outline">
+        <div class="py-2.5 first:pt-0 flex items-start justify-between gap-3">
+          <div>
+            <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              Indian Institute of Technology Madras
+            </div>
+          </div>
+          <span class="font-mono text-[11px] text-light-secondary dark:text-dark-secondary shrink-0">
+            2025 — 2029
+          </span>
+        </div>
+
+        <div class="py-2.5 last:pb-0 flex items-start justify-between gap-3">
+          <div>
+            <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              Shri Chandmal Tarachand Bora Arts, Science &amp; Commerce College, Shirur
+            </div>
+            <div class="text-[12px] text-light-secondary dark:text-dark-secondary">
+              12th — PCM
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION H: ACHIEVEMENTS -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline">
+      <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary mb-3">
+        Achievements
+      </h2>
+      <div class="divide-y divide-light-outline dark:divide-dark-outline">
+        <div class="py-2.5 first:pt-0 flex items-start justify-between gap-3">
+          <div>
+            <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              Won 3 hackathons
+            </div>
+          </div>
+        </div>
+
+        <div class="py-2.5 flex items-start justify-between gap-3">
+          <div>
+            <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              Open-source contributions
+            </div>
+          </div>
+        </div>
+
+        <div class="py-2.5 flex items-start justify-between gap-3">
+          <div>
+            <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              Notion Campus Leader
+            </div>
+          </div>
+        </div>
+
+        <div class="py-2.5 last:pb-0 flex items-start justify-between gap-3">
+          <div>
+            <div class="font-medium text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              Product development experience at IIT Madras
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION I: PERSONAL POSITIONING DIAGRAM -->
+    <section class="p-5 border-b border-light-outline dark:border-dark-outline flex flex-col items-center">
+      <h2 class="text-[11px] font-mono font-medium uppercase tracking-wider text-light-secondary dark:text-dark-secondary mb-4 self-start">
+        Positioning
+      </h2>
+
+      <div class="relative w-full max-w-[340px] aspect-square flex items-center justify-center my-2">
+        <svg class="w-full h-full" viewBox="0 0 340 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="170" cy="115" r="75" class="stroke-light-outline dark:stroke-dark-outline" stroke-width="1" stroke-dasharray="2 2" fill="transparent"></circle>
+          <circle cx="170" cy="225" r="75" class="stroke-light-outline dark:stroke-dark-outline" stroke-width="1" stroke-dasharray="2 2" fill="transparent"></circle>
+          <circle cx="115" cy="170" r="75" class="stroke-light-outline dark:stroke-dark-outline" stroke-width="1" stroke-dasharray="2 2" fill="transparent"></circle>
+          <circle cx="225" cy="170" r="75" class="stroke-light-outline dark:stroke-dark-outline" stroke-width="1" stroke-dasharray="2 2" fill="transparent"></circle>
+        </svg>
+
+        <span class="absolute top-4 text-[11px] font-mono text-light-secondary dark:text-dark-secondary text-center px-2 py-0.5 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline">
+          Design Engineer
+        </span>
+
+        <span class="absolute bottom-4 text-[11px] font-mono text-light-secondary dark:text-dark-secondary text-center px-2 py-0.5 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline">
+          Product Design &amp; Research
+        </span>
+
+        <span class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-1 sm:translate-x-0 text-[10px] font-mono text-light-secondary dark:text-dark-secondary text-center px-1.5 py-0.5 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline">
+          Backend Architecture
+        </span>
+
+        <span class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1 sm:translate-x-0 text-[10px] font-mono text-light-secondary dark:text-dark-secondary text-center px-1.5 py-0.5 rounded bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline">
+          Growth &amp; GTM
+        </span>
+
+        <div class="absolute z-10 w-9 h-9 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex items-center justify-center shadow-sm">
+          <span class="font-mono text-[10px] font-bold text-accent">SP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION J: CLOSING CTA -->
+    <section class="p-6 border-b border-light-outline dark:border-dark-outline text-center flex flex-col items-center">
+      <p class="text-body-md font-medium text-light-on-surface dark:text-dark-on-surface mb-3">
+        Still reading? That means something clicked. Let&#39;s talk.
+      </p>
+      <a href="../contact/Contact.html" class="inline-flex items-center justify-center px-4 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-medium text-body-sm hover:opacity-90 active:scale-[0.98] transition-all cursor-pointer">
+        <span data-design-text-token="label-md">Book a free call</span>
+      </a>
+    </section>
+
+    <!-- SECTION K: FOOTER -->
+    <footer class="p-5 text-center text-[11px] font-mono text-light-secondary dark:text-dark-secondary space-y-1">
+      <div>Designed and developed by Shubham Pawar</div>
+      <div>© 2026. Built in the open.</div>
+    </footer>
+
+  </div>
+
+  <!-- COMMAND / SEARCH MODAL (⌘K) -->
+  <div id="search-modal" class="fixed inset-0 bg-black/40 backdrop-blur-none z-50 hidden flex items-start justify-center pt-24 px-4">
+    <div class="w-full max-w-md bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline rounded-lg overflow-hidden shadow-2xl">
+      <div class="p-3 border-b border-light-outline dark:border-dark-outline flex items-center gap-2">
+        <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary">search</span>
+        <input id="search-input" type="text" placeholder="Search projects, skills, or navigate..." class="w-full bg-transparent border-none text-body-sm text-light-on-surface dark:text-dark-on-surface placeholder:text-light-secondary dark:placeholder:text-dark-secondary focus:outline-none focus:ring-0">
+        <kbd class="font-mono text-[10px] text-light-secondary dark:text-dark-secondary border border-light-outline dark:border-dark-outline px-1.5 py-0.5 rounded">ESC</kbd>
+      </div>
+      <div class="p-2 max-h-64 overflow-y-auto divide-y divide-light-outline dark:divide-dark-outline text-body-sm">
+        <a href="../projects/Projects.html" class="flex items-center justify-between p-2 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span>Go to Projects</span>
+          <span class="font-mono text-[10px] text-light-secondary dark:text-dark-secondary">View all 6 shipped apps</span>
+        </a>
+        <a href="../contact/Contact.html" class="flex items-center justify-between p-2 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span>Go to Contact</span>
+          <span class="font-mono text-[10px] text-light-secondary dark:text-dark-secondary">Calendly &amp; Direct Email</span>
+        </a>
+        <a href="#" class="flex items-center justify-between p-2 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span>Stitch Studio</span>
+          <span class="font-mono text-[10px] text-light-secondary dark:text-dark-secondary">Project #1</span>
+        </a>
+        <a href="#" class="flex items-center justify-between p-2 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span>PromptMesh</span>
+          <span class="font-mono text-[10px] text-light-secondary dark:text-dark-secondary">Project #2</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT: Theme Toggle, Sound Toggle, Heatmap Generator, Search Modal -->
+  <script>
+    // 1. Theme Management (Defaults to Light Mode)
+    const htmlEl = document.documentElement;
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        htmlEl.classList.add('dark');
+        themeIcon.textContent = 'light_mode';
+      } else {
+        htmlEl.classList.remove('dark');
+        themeIcon.textContent = 'dark_mode';
+      }
+    }
+
+    // Default to Light Mode
+    let isDarkMode = false;
+    try {
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      if (savedTheme) {
+        isDarkMode = savedTheme === 'dark';
+      }
+    } catch (e) {
+      // Sandboxed iframe protection
+    }
+    applyTheme(isDarkMode);
+
+    themeToggleBtn.addEventListener('click', () => {
+      isDarkMode = !isDarkMode;
+      applyTheme(isDarkMode);
+      playClickSound();
+      try {
+        localStorage.setItem('portfolio-theme', isDarkMode ? 'dark' : 'light');
+      } catch (e) {}
+    });
+
+    // 2. Sound Toggle (Audio context micro-click)
+    let soundEnabled = true;
+    const soundToggleBtn = document.getElementById('sound-toggle');
+    const soundIcon = document.getElementById('sound-icon');
+
+    soundToggleBtn.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      soundIcon.textContent = soundEnabled ? 'volume_up' : 'volume_off';
+      playClickSound();
+    });
+
+    function playClickSound() {
+      if (!soundEnabled) return;
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(800, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(400, ctx.currentTime + 0.04);
+        gain.gain.setValueAtTime(0.05, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.04);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.04);
+      } catch (err) {}
+    }
+
+    // 3. GitHub Activity Heatmap Generation
+    const heatmapGrid = document.getElementById('heatmap-grid');
+    if (heatmapGrid) {
+      const levels = [
+        'bg-light-outline dark:bg-dark-outline',
+        'bg-emerald-200 dark:bg-emerald-950',
+        'bg-emerald-400 dark:bg-emerald-800',
+        'bg-emerald-600 dark:bg-emerald-600',
+        'bg-emerald-700 dark:bg-emerald-500'
+      ];
+      // Generate 30 weeks of 7 days
+      for (let w = 0; w < 30; w++) {
+        const col = document.createElement('div');
+        col.className = 'flex flex-col gap-1';
+        for (let d = 0; d < 7; d++) {
+          const cell = document.createElement('div');
+          // pseudo-random deterministic intensity
+          const rand = (w * 7 + d * 13) % 17;
+          let levelIdx = 0;
+          if (rand > 13) levelIdx = 4;
+          else if (rand > 9) levelIdx = 3;
+          else if (rand > 6) levelIdx = 2;
+          else if (rand > 3) levelIdx = 1;
+
+          cell.className = `heatmap-cell ${levels[levelIdx]}`;
+          cell.title = `Contributions: ${levelIdx * 3}`;
+          col.appendChild(cell);
+        }
+        heatmapGrid.appendChild(col);
+      }
+    }
+
+    // 4. Command Search Modal (⌘K / Ctrl+K)
+    const searchModal = document.getElementById('search-modal');
+    const searchBtn = document.getElementById('search-btn');
+    const searchInput = document.getElementById('search-input');
+
+    function openSearch() {
+      searchModal.classList.remove('hidden');
+      searchInput.focus();
+      playClickSound();
+    }
+
+    function closeSearch() {
+      searchModal.classList.add('hidden');
+      searchInput.value = '';
+    }
+
+    searchBtn.addEventListener('click', openSearch);
+
+    searchModal.addEventListener('click', (e) => {
+      if (e.target === searchModal) closeSearch();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (searchModal.classList.contains('hidden')) {
+          openSearch();
+        } else {
+          closeSearch();
+        }
+      }
+      if (e.key === 'Escape' && !searchModal.classList.contains('hidden')) {
+        closeSearch();
+      }
+    });
+
+    // 5. Interactive 3D Dotted Particle Banner
+    (function initDottedBanner3D() {
+      const container = document.getElementById('dotted-banner-3d');
+      const canvas = document.getElementById('dotted-banner-canvas');
+      if (!container || !canvas) return;
+
+      const ctx = canvas.getContext('2d', { alpha: true });
+      if (!ctx) return;
+
+      const GRID_SPACING = 14;
+      const BASE_DOT_RADIUS = 1.3;
+      const PERSPECTIVE = 260;
+      const CURSOR_RADIUS = 115;
+      const RIPPLE_SPEED = 260;
+      const RIPPLE_BANDWIDTH = 42;
+      const RIPPLE_DURATION = 1.25;
+      const SPRING_STIFFNESS = 68;
+      const SPRING_DAMPING = 9.2;
+
+      const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const coarsePointerQuery = window.matchMedia('(pointer: coarse)');
+
+      let prefersReducedMotion = motionQuery.matches;
+      let isCoarsePointer = coarsePointerQuery.matches;
+      let isDark = htmlEl.classList.contains('dark');
+
+      let width = container.clientWidth || 570;
+      let height = container.clientHeight || 100;
+      let dpr = Math.max(1, Math.min(2, window.devicePixelRatio || 1));
+
+      function clamp(val, min, max) {
+        return Math.max(min, Math.min(max, val));
+      }
+
+      function lerp(a, b, t) {
+        return a + (b - a) * t;
+      }
+
+      function createParticles(w, h, coarse) {
+        const list = [];
+        if (w <= 0 || h <= 0) return list;
+
+        const spacing = coarse ? 16 : GRID_SPACING;
+        const half = spacing / 2;
+        const cols = Math.ceil(w / spacing);
+        const rows = Math.ceil(h / spacing);
+
+        for (let row = 0; row < rows; row++) {
+          const py = half + row * spacing;
+          if (py > h + 2) continue;
+
+          for (let col = 0; col < cols; col++) {
+            const px = half + col * spacing;
+            if (px > w + 2) continue;
+
+            const seed = Math.sin(col * 12.9898 + row * 78.233) * 43758.5453;
+            const rand = seed - Math.floor(seed);
+            const seed2 = Math.sin(col * 39.346 + row * 11.135) * 24634.6345;
+            const rand2 = seed2 - Math.floor(seed2);
+
+            const homeZ = (rand - 0.5) * 24;
+
+            list.push({
+              homeX: px,
+              homeY: py,
+              homeZ,
+              x: px,
+              y: py,
+              z: homeZ,
+              vx: 0,
+              vy: 0,
+              vz: 0,
+              baseRadius: BASE_DOT_RADIUS * (0.85 + rand2 * 0.32),
+              phaseX: rand * Math.PI * 2,
+              phaseY: rand2 * Math.PI * 2,
+              phaseZ: (rand + rand2) * Math.PI,
+              freq: 0.9 + rand * 0.65,
+              depthWeight: 0.78 + rand2 * 0.48,
+              glow: 0
+            });
+          }
+        }
+        return list;
+      }
+
+      let particles = createParticles(width, height, isCoarsePointer);
+
+      const pointer = {
+        targetX: width * 0.5,
+        targetY: height * 0.5,
+        x: width * 0.5,
+        y: height * 0.5,
+        active: false,
+        alpha: 0
+      };
+
+      const ripples = [];
+      let rafId = null;
+      let lastTime = performance.now();
+      let elapsed = 0;
+      let isVisible = true;
+      let isDocumentVisible = !document.hidden;
+
+      function configureCanvasSize() {
+        const nextWidth = container.clientWidth;
+        const nextHeight = container.clientHeight;
+        const nextDpr = clamp(window.devicePixelRatio || 1, 1, 2);
+
+        if (nextWidth === 0 || nextHeight === 0) return;
+
+        width = nextWidth;
+        height = nextHeight;
+        dpr = nextDpr;
+
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+        canvas.style.width = `${width}px`;
+        canvas.style.height = `${height}px`;
+
+        particles = createParticles(width, height, isCoarsePointer);
+        if (!pointer.active) {
+          pointer.targetX = width * 0.5;
+          pointer.targetY = height * 0.5;
+          pointer.x = pointer.targetX;
+          pointer.y = pointer.targetY;
+        }
+      }
+
+      function renderFrame(dt, nowSec, animate) {
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, width, height);
+
+        const centerX = width * 0.5;
+        const centerY = height * 0.5;
+
+        const pointerEase = dt > 0 ? 1 - Math.exp(-16 * dt) : 1;
+        pointer.x = lerp(pointer.x, pointer.targetX, pointerEase);
+        pointer.y = lerp(pointer.y, pointer.targetY, pointerEase);
+        pointer.alpha = lerp(
+          pointer.alpha,
+          pointer.active ? 1 : 0,
+          dt > 0 ? 1 - Math.exp(-9 * dt) : 1
+        );
+
+        const camOffsetX =
+          animate && !isCoarsePointer
+            ? ((pointer.x - centerX) / Math.max(centerX, 1)) * 9 * pointer.alpha
+            : 0;
+        const camOffsetY =
+          animate && !isCoarsePointer
+            ? ((pointer.y - centerY) / Math.max(centerY, 1)) * 4.5 * pointer.alpha
+            : 0;
+
+        if (animate && pointer.alpha > 0.01 && !isCoarsePointer) {
+          const glowRadius = CURSOR_RADIUS * 1.1;
+          const grad = ctx.createRadialGradient(
+            pointer.x,
+            pointer.y,
+            0,
+            pointer.x,
+            pointer.y,
+            glowRadius
+          );
+          if (isDark) {
+            grad.addColorStop(0, `rgba(255, 255, 255, ${(0.14 * pointer.alpha).toFixed(4)})`);
+            grad.addColorStop(0.42, `rgba(235, 235, 235, ${(0.055 * pointer.alpha).toFixed(4)})`);
+            grad.addColorStop(1, 'rgba(255, 255, 255, 0)');
+          } else {
+            grad.addColorStop(0, `rgba(17, 17, 17, ${(0.07 * pointer.alpha).toFixed(4)})`);
+            grad.addColorStop(0.45, `rgba(17, 17, 17, ${(0.025 * pointer.alpha).toFixed(4)})`);
+            grad.addColorStop(1, 'rgba(17, 17, 17, 0)');
+          }
+          ctx.fillStyle = grad;
+          ctx.fillRect(
+            pointer.x - glowRadius,
+            pointer.y - glowRadius,
+            glowRadius * 2,
+            glowRadius * 2
+          );
+        }
+
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          if (nowSec - ripples[i].startTime > RIPPLE_DURATION) {
+            ripples.splice(i, 1);
+          }
+        }
+
+        const springDamp = dt > 0 ? Math.exp(-SPRING_DAMPING * dt) : 1;
+
+        const restR = isDark ? 56 : 212;
+        const restG = isDark ? 56 : 212;
+        const restB = isDark ? 56 : 212;
+
+        const activeR = isDark ? 245 : 38;
+        const activeG = isDark ? 245 : 38;
+        const activeB = isDark ? 245 : 38;
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+
+          if (animate) {
+            const floatAmpXY = isCoarsePointer ? 2.0 : 1.65;
+            const floatAmpZ = isCoarsePointer ? 18 : 14;
+
+            const waveField =
+              Math.sin(p.homeX * 0.024 - elapsed * 1.15 + p.homeY * 0.018) *
+              (isCoarsePointer ? 1.4 : 0.9);
+
+            const floatX = Math.sin(elapsed * p.freq + p.phaseX) * floatAmpXY;
+            const floatY =
+              Math.cos(elapsed * (p.freq * 0.85) + p.phaseY) * floatAmpXY + waveField;
+            const floatZ =
+              Math.sin(elapsed * (p.freq * 0.72) + p.phaseZ) * floatAmpZ - waveField * 10;
+
+            let targetX = p.homeX + floatX;
+            let targetY = p.homeY + floatY;
+            let targetZ = p.homeZ + floatZ;
+            let targetGlow = clamp((-floatZ / 24) * 0.14, 0, 0.14);
+
+            if (pointer.alpha > 0.01 && !isCoarsePointer) {
+              const dx = p.homeX - pointer.x;
+              const dy = p.homeY - pointer.y;
+              const distSq = dx * dx + dy * dy;
+
+              if (distSq < CURSOR_RADIUS * CURSOR_RADIUS) {
+                const dist = Math.sqrt(distSq) || 0.001;
+                const norm = 1 - dist / CURSOR_RADIUS;
+                const falloff = norm * norm * (3 - 2 * norm) * pointer.alpha;
+
+                const repelXY = falloff * 22 * p.depthWeight;
+                targetX += (dx / dist) * repelXY;
+                targetY += (dy / dist) * repelXY;
+                targetZ -= Math.sin(norm * Math.PI) * 52 * pointer.alpha * p.depthWeight;
+
+                targetGlow = Math.max(targetGlow, falloff * 0.95);
+              }
+            }
+
+            for (let r = 0; r < ripples.length; r++) {
+              const ripple = ripples[r];
+              const age = nowSec - ripple.startTime;
+              const waveRadius = age * RIPPLE_SPEED;
+              const dx = p.homeX - ripple.x;
+              const dy = p.homeY - ripple.y;
+              const dist = Math.sqrt(dx * dx + dy * dy) || 0.001;
+              const diff = Math.abs(dist - waveRadius);
+
+              if (diff < RIPPLE_BANDWIDTH) {
+                const lifeFade = 1 - age / RIPPLE_DURATION;
+                const ringProfile = Math.cos((diff / RIPPLE_BANDWIDTH) * (Math.PI * 0.5));
+                const impulse = ringProfile * ringProfile * lifeFade;
+
+                targetX += (dx / dist) * impulse * 16;
+                targetY += (dy / dist) * impulse * 16;
+                targetZ -= impulse * 48;
+                targetGlow = Math.max(targetGlow, impulse);
+              }
+            }
+
+            if (dt > 0) {
+              p.vx = (p.vx + (targetX - p.x) * SPRING_STIFFNESS * dt) * springDamp;
+              p.vy = (p.vy + (targetY - p.y) * SPRING_STIFFNESS * dt) * springDamp;
+              p.vz = (p.vz + (targetZ - p.z) * SPRING_STIFFNESS * dt) * springDamp;
+
+              p.x += p.vx * dt;
+              p.y += p.vy * dt;
+              p.z += p.vz * dt;
+              p.glow = lerp(p.glow, targetGlow, 1 - Math.exp(-14 * dt));
+            }
+          } else {
+            p.x = p.homeX;
+            p.y = p.homeY;
+            p.z = 0;
+            p.glow = 0;
+          }
+
+          const zDepth = animate ? p.z : 0;
+          const safeDepth = Math.max(PERSPECTIVE + zDepth, 55);
+          const perspectiveScale = PERSPECTIVE / safeDepth;
+
+          const screenX =
+            centerX + (p.x - centerX - camOffsetX * (zDepth * 0.03 + 0.5)) * perspectiveScale;
+          const screenY =
+            centerY + (p.y - centerY - camOffsetY * (zDepth * 0.03 + 0.5)) * perspectiveScale;
+
+          const radius = clamp(p.baseRadius * perspectiveScale * (1 + p.glow * 0.45), 0.6, 2.9);
+
+          const depthAlpha = animate ? clamp(0.86 - zDepth * 0.011, 0.42, 1) : 1;
+          const mix = clamp(p.glow, 0, 1);
+
+          const rCol = Math.round(lerp(restR, activeR, mix));
+          const gCol = Math.round(lerp(restG, activeG, mix));
+          const bCol = Math.round(lerp(restB, activeB, mix));
+          const alpha = clamp(depthAlpha + mix * 0.25, 0.35, 1);
+
+          if (mix > 0.16) {
+            ctx.beginPath();
+            ctx.arc(screenX, screenY, radius * 2.25, 0, Math.PI * 2);
+            ctx.fillStyle = isDark
+              ? `rgba(255, 255, 255, ${(mix * 0.18).toFixed(3)})`
+              : `rgba(17, 17, 17, ${(mix * 0.08).toFixed(3)})`;
+            ctx.fill();
+          }
+
+          ctx.beginPath();
+          ctx.arc(screenX, screenY, radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${rCol}, ${gCol}, ${bCol}, ${alpha.toFixed(3)})`;
+          ctx.fill();
+        }
+      }
+
+      function tick(now) {
+        if (!isVisible || !isDocumentVisible || prefersReducedMotion) {
+          rafId = null;
+          return;
+        }
+
+        const dt = Math.min((now - lastTime) / 1000, 0.05);
+        lastTime = now;
+        elapsed += dt;
+
+        renderFrame(dt, now / 1000, true);
+        rafId = window.requestAnimationFrame(tick);
+      }
+
+      function startLoop() {
+        if (prefersReducedMotion) {
+          renderFrame(0, performance.now() / 1000, false);
+          return;
+        }
+        if (rafId === null && isVisible && isDocumentVisible) {
+          lastTime = performance.now();
+          rafId = window.requestAnimationFrame(tick);
+        }
+      }
+
+      function stopLoop() {
+        if (rafId !== null) {
+          window.cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+      }
+
+      configureCanvasSize();
+      renderFrame(0, performance.now() / 1000, !prefersReducedMotion);
+      startLoop();
+
+      function updatePointerFromEvent(e) {
+        const rect = container.getBoundingClientRect();
+        pointer.targetX = e.clientX - rect.left;
+        pointer.targetY = e.clientY - rect.top;
+      }
+
+      const handlePointerEnter = (e) => {
+        if (prefersReducedMotion || e.pointerType === 'touch') return;
+        updatePointerFromEvent(e);
+        pointer.x = pointer.targetX;
+        pointer.y = pointer.targetY;
+        pointer.active = true;
+      };
+
+      const handlePointerMove = (e) => {
+        if (prefersReducedMotion || e.pointerType === 'touch') return;
+        updatePointerFromEvent(e);
+        pointer.active = true;
+      };
+
+      const handlePointerLeave = () => {
+        pointer.active = false;
+      };
+
+      const handlePointerDown = (e) => {
+        if (prefersReducedMotion) return;
+        const rect = container.getBoundingClientRect();
+        ripples.push({
+          x: e.clientX - rect.left,
+          y: e.clientY - rect.top,
+          startTime: performance.now() / 1000
+        });
+        if (ripples.length > 5) ripples.shift();
+      };
+
+      container.addEventListener('pointerenter', handlePointerEnter);
+      container.addEventListener('pointermove', handlePointerMove);
+      container.addEventListener('pointerleave', handlePointerLeave);
+      container.addEventListener('pointerdown', handlePointerDown);
+
+      const resizeObserver = new ResizeObserver(() => {
+        configureCanvasSize();
+        if (prefersReducedMotion) {
+          renderFrame(0, performance.now() / 1000, false);
+        } else {
+          startLoop();
+        }
+      });
+      resizeObserver.observe(container);
+
+      let intersectionObserver = null;
+      if (typeof IntersectionObserver !== 'undefined') {
+        intersectionObserver = new IntersectionObserver(
+          (entries) => {
+            const entry = entries[0];
+            if (!entry) return;
+            isVisible = entry.isIntersecting || entry.intersectionRatio > 0;
+            if (isVisible) startLoop();
+            else stopLoop();
+          },
+          { threshold: 0 }
+        );
+        intersectionObserver.observe(container);
+      }
+
+      const themeObserver = new MutationObserver(() => {
+        const nextDark = htmlEl.classList.contains('dark');
+        if (nextDark !== isDark) {
+          isDark = nextDark;
+          if (prefersReducedMotion) {
+            renderFrame(0, performance.now() / 1000, false);
+          }
+        }
+      });
+      themeObserver.observe(htmlEl, {
+        attributes: true,
+        attributeFilter: ['class']
+      });
+
+      const handleVisibilityChange = () => {
+        isDocumentVisible = !document.hidden;
+        if (isDocumentVisible) startLoop();
+        else stopLoop();
+      };
+      document.addEventListener('visibilitychange', handleVisibilityChange);
+
+      const handleMotionChange = (e) => {
+        prefersReducedMotion = e.matches;
+        if (prefersReducedMotion) {
+          stopLoop();
+          renderFrame(0, performance.now() / 1000, false);
+        } else {
+          startLoop();
+        }
+      };
+      motionQuery.addEventListener('change', handleMotionChange);
+
+      const handlePointerTypeChange = (e) => {
+        isCoarsePointer = e.matches;
+        configureCanvasSize();
+        if (prefersReducedMotion) {
+          renderFrame(0, performance.now() / 1000, false);
+        }
+      };
+      coarsePointerQuery.addEventListener('change', handlePointerTypeChange);
+
+      window.addEventListener('pagehide', () => {
+        stopLoop();
+        container.removeEventListener('pointerenter', handlePointerEnter);
+        container.removeEventListener('pointermove', handlePointerMove);
+        container.removeEventListener('pointerleave', handlePointerLeave);
+        container.removeEventListener('pointerdown', handlePointerDown);
+        document.removeEventListener('visibilitychange', handleVisibilityChange);
+        motionQuery.removeEventListener('change', handleMotionChange);
+        coarsePointerQuery.removeEventListener('change', handlePointerTypeChange);
+        resizeObserver.disconnect();
+        if (intersectionObserver) intersectionObserver.disconnect();
+        themeObserver.disconnect();
+      });
+    })();
+  </script>
+
+
+</body></html>
